@@ -1,0 +1,75 @@
+IPL Auction Stress Test - 2026-03-28 21:04:32.904694
+=============================================
+
+Degradation thresholds:
+  Latency     > 50.0ms
+  Fail rate   > 5%
+  Throughput drop > 20% from peak
+
+[2026-03-28 21:06:03] Stage 1 --  10 Clients
+  Status         : OK
+  Active Clients : 9
+  Conn OK/FAIL   : 10 / 0
+  Total Bids     : 638
+  Failed Bids    : 0
+  Fail Rate      : 0.0%
+  Throughput     : 7.1 bids/sec
+  Avg Latency    : 0.22 ms
+---------------------------------------------
+[2026-03-28 21:07:36] Stage 2 --  30 Clients
+  Status         : OK
+  Active Clients : 34
+  Conn OK/FAIL   : 40 / 0
+  Total Bids     : 3335
+  Failed Bids    : 0
+  Fail Rate      : 0.0%
+  Throughput     : 29.6 bids/sec
+  Avg Latency    : 0.22 ms
+---------------------------------------------
+[2026-03-28 21:09:10] Stage 3 --  60 Clients
+  Status         : OK
+  Active Clients : 76
+  Conn OK/FAIL   : 100 / 0
+  Total Bids     : 9766
+  Failed Bids    : 0
+  Fail Rate      : 0.0%
+  Throughput     : 70.0 bids/sec
+  Avg Latency    : 0.22 ms
+---------------------------------------------
+[2026-03-28 21:10:44] Stage 4 -- 120 Clients
+  Status         : OK
+  Active Clients : 142
+  Conn OK/FAIL   : 220 / 0
+  Total Bids     : 22416
+  Failed Bids    : 0
+  Fail Rate      : 0.0%
+  Throughput     : 136.6 bids/sec
+  Avg Latency    : 0.21 ms
+---------------------------------------------
+[2026-03-28 21:12:20] Stage 5 -- 300 Clients
+  Status         : OK
+  Active Clients : 344
+  Conn OK/FAIL   : 520 / 0
+  Total Bids     : 52407
+  Failed Bids    : 0
+  Fail Rate      : 0.0%
+  Throughput     : 318.1 bids/sec
+  Avg Latency    : 0.21 ms
+---------------------------------------------
+
+FINAL SUMMARY
+  Total Connections : 520
+  Successful        : 520
+  Failed            : 0
+  Total Bids        : 53227
+  Failed Bids       : 0
+  Peak Throughput   : 318.1 bids/sec
+  Avg Latency       : 0.21 ms
+
+
+CAPACITY VERDICT
+=============================================
+  Server handled ALL 300 clients cleanly.
+  No degradation detected at any load stage.
+  Estimated capacity: > 300 concurrent clients.
+=============================================
